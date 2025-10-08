@@ -1,0 +1,502 @@
+/* ==========================================================
+   RGUKT Nuzvid Campus Magazine
+   Global Stylesheet (clean, professional & consistent)
+   Designed for index.html, about.html, archive.html, etc.
+========================================================== */
+
+/* =========================================
+   FONT & BASE
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TOP BANNER - OPTIMIZED FOR YOUTUBE BANNER DIMENSIONS (2560x1440)
+   Shows bottom portion with magazine name, cuts off top
+========================================= */
+.top-banner {
+  width: 100%;
+  height: 220px; /* Reduced from 270px */
+  text-align: center;
+  background-color: #fff;
+  overflow: hidden;
+  display: block;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.top-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover to fill the space */
+  object-position: center bottom; /* Show BOTTOM (magazine name), cut TOP */
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+   NAVBAR - ATTACHED TO BANNER
+========================================= */
+.nav-scroller {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.main-menu {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.custom-navbar {
+  background-color: #000000;
+  padding: 0.3rem 0; /* Much smaller - reduced from 0.5rem */
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  z-index: 100;
+  margin: 0;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.main-menu-nav {
+  padding: 0;
+}
+
+.custom-navbar .nav-link {
+  color: #ffffff !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  font-size: 0.85rem; /* Smaller font - reduced from 0.9rem */
+  margin: 0 10px; /* Tighter spacing - reduced from 12px */
+  padding: 4px 0; /* Smaller padding - reduced from 6px */
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #f1c40f !important;
+}
+
+.custom-navbar .nav-link::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #f1c40f;
+  transition: width 0.3s;
+  margin: auto;
+  margin-top: 4px;
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Mobile toggler */
+.navbar-dark .navbar-toggler {
+  border: none;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+
+/* =========================================
+   MAIN CONTENT AREA
+========================================= */
+#main-content {
+  margin: 0;
+  padding: 60px 0;
+  min-height: 400px;
+}
+
+/* =========================================
+   PAGE SECTIONS
+========================================= */
+section {
+  padding: 60px 0;
+}
+
+/* About Section */
+.about-section {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.about-section h1 {
+  font-family: 'Lora', serif;
+  font-weight: 500;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1.5rem;
+}
+
+.about-section p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 1.2rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-highlight {
+  background: #fff;
+  border-left: 5px solid #7d1b17;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border-radius: 8px;
+}
+
+/* =========================================
+   FOOTER SECTION - COMPLETELY FIXED
+========================================= */
+footer {
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+/* Maroon Section */
+.footer-maroon {
+  background-color: #7d1b17;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 20px 20px; /* Much smaller - reduced from 35px */
+  margin: 0;
+}
+
+/* Top Links */
+.footer-top {
+  margin-bottom: 0;
+}
+
+.footer-top ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px; /* Tighter gap - reduced from 45px */
+  justify-content: center;
+  font-size: 0.9rem; /* Smaller font - reduced from 17px */
+}
+
+.footer-top ul li {
+  margin: 0;
+}
+
+.footer-top ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+}
+
+.footer-top ul li a:hover {
+  color: #f1c40f;
+}
+
+/* Separator */
+.footer-separator {
+  height: 1px;
+  background-color: #ffffff;
+  width: 80%;
+  margin: 15px auto; /* Reduced from 25px */
+}
+
+/* Bottom Links */
+.footer-bottom {
+  margin-top: 0;
+}
+
+.footer-bottom ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px; /* Tighter gap - reduced from 35px */
+  justify-content: center;
+  font-size: 0.85rem; /* Smaller font - reduced from 16px */
+}
+
+.footer-bottom ul li {
+  margin: 0;
+}
+
+.footer-bottom ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom ul li a:hover {
+  color: #f1c40f;
+}
+
+/* Monthly Banner in Footer - OPTIMIZED FOR YOUTUBE BANNER */
+footer .top-banner {
+  width: 100%;
+  height: 280px; /* Increased from 240px */
+  margin: 0;
+  padding: 0;
+  display: block;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+footer .top-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover to fill the space */
+  object-position: center bottom; /* Show BOTTOM (magazine name), cut TOP */
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+   COPYRIGHT SECTION
+========================================= */
+.rgukt-copyrights {
+  background-color: #2b2a2a;
+  color: #ffffff;
+  padding: 15px 0; /* Reduced from 25px */
+  font-family: 'Poppins', sans-serif;
+  border-top: 1px solid #2b2b2a;
+  margin: 0;
+}
+
+.rgukt-copyrights .container {
+  padding: 0 15px;
+}
+
+.rgukt-copyrights p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 0.8rem; /* Smaller font - reduced from 14px */
+}
+
+.rgukt-copyrights ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+
+.rgukt-copyrights ul li {
+  margin: 0;
+}
+
+.rgukt-copyrights ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.8rem; /* Smaller font - reduced from 14px */
+  transition: color 0.3s ease;
+}
+
+.rgukt-copyrights ul li a:hover {
+  color: #fad724;
+}
+
+/* =========================================
+   ARCHIVE PAGE SPECIFIC STYLES
+========================================= */
+.card {
+  border: 1px solid #ddd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #7d1b17;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background-color: #7d1b17;
+  border-color: #7d1b17;
+  padding: 10px 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #5a1310;
+  border-color: #5a1310;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(125, 27, 23, 0.3);
+}
+
+/* =========================================
+   RESPONSIVE FIXES
+========================================= */
+@media (max-width: 992px) {
+  .custom-navbar .nav-link {
+    margin: 6px 10px; /* Reduced spacing */
+    font-size: 0.8rem; /* Smaller font */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Banner adjustments for mobile - show 3/4 of image */
+  .top-banner {
+    height: 150px; /* Reduced from 180px */
+  }
+  
+  footer .top-banner {
+    height: 180px; /* Increased from 160px */
+  }
+  
+  /* Navbar mobile */
+  .custom-navbar {
+    padding: 0.3rem 0; /* Keep compact on mobile */
+  }
+  
+  .custom-navbar .nav-link {
+    margin: 4px 0; /* Reduced from 5px */
+    padding: 6px 15px; /* Reduced vertical padding */
+    text-align: center;
+    font-size: 0.8rem; /* Smaller font */
+  }
+  
+  /* Footer mobile */
+  .footer-top ul,
+  .footer-bottom ul {
+    gap: 15px; /* Reduced from 20px */
+    font-size: 0.85rem; /* Smaller font */
+  }
+
+  .footer-maroon {
+    padding: 15px 15px; /* Reduced from 25px */
+  }
+
+  .rgukt-copyrights {
+    padding: 12px 0; /* Reduced from 20px */
+  }
+
+  .rgukt-copyrights ul {
+    flex-direction: column;
+    gap: 6px; /* Reduced from 8px */
+  }
+
+  .rgukt-copyrights p,
+  .rgukt-copyrights ul li a {
+    font-size: 0.75rem; /* Smaller - reduced from 13px */
+  }
+
+  /* About section mobile */
+  .about-section h1 {
+    font-size: 1.6rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+  
+  /* Archive cards mobile */
+  .card-img-top {
+    height: 200px;
+  }
+  
+  /* Main content mobile */
+  #main-content {
+    padding: 40px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Small mobile - show 3/4 of image */
+  .top-banner {
+    height: 110px; /* Reduced from 130px */
+  }
+  
+  footer .top-banner {
+    height: 140px; /* Increased from 120px */
+  }
+  
+  .footer-top ul,
+  .footer-bottom ul {
+    gap: 12px; /* Much tighter - reduced from 15px */
+    font-size: 0.8rem; /* Smaller font */
+  }
+  
+  .footer-maroon {
+    padding: 12px 10px; /* Much smaller */
+  }
+  
+  .footer-separator {
+    margin: 10px auto; /* Reduced spacing */
+  }
+  
+  .about-section h1 {
+    font-size: 1.4rem;
+  }
+}
+
+/* =========================================
+   UTILITY CLASSES
+========================================= */
+.no-margin {
+  margin: 0 !important;
+}
+
+.no-padding {
+  padding: 0 !important;
+}
+
+/* Force remove Bootstrap margins */
+.mb-2 {
+  margin-bottom: 0 !important;
+}

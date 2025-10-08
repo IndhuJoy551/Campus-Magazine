@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - RGUKT Nuzvid Campus Magazine</title>
+  <meta name="description" content="About RGUKT Nuzvid Campus Magazine. Learn more about our mission, vision, and editorial team.">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    .about-hero {
+      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+      color: white;
+      padding: 80px 0 60px 0;
+      margin-top: 0;
+    }
+    
+    .about-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+    
+    .about-hero p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 300;
+      opacity: 0.95;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+    
+    .content-section {
+      padding: 80px 0;
+      background: #ffffff;
+    }
+    
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      color: #7d1b17;
+      margin-bottom: 40px;
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: #7d1b17;
+    }
+    
+    .mission-card {
+      background: #f8f9fa;
+      border-radius: 12px;
+      padding: 40px;
+      margin-bottom: 30px;
+      border-left: 4px solid #7d1b17;
+      transition: all 0.3s ease;
+    }
+    
+    .mission-card:hover {
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transform: translateY(-5px);
+    }
+    
+    .mission-card h3 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      color: #7d1b17;
+      margin-bottom: 15px;
+    }
+    
+    .mission-card p {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #555;
+      margin: 0;
+    }
+    
+    .stats-section {
+      background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      padding: 60px 0;
+      color: white;
+    }
+    
+    .stat-box {
+      text-align: center;
+      padding: 20px;
+    }
+    
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      color: #f1c40f;
+      display: block;
+      margin-bottom: 10px;
+    }
+    
+    .stat-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      opacity: 0.9;
+    }
+    
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .value-item {
+      text-align: center;
+      padding: 30px 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    
+    .value-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    }
+    
+    .value-icon {
+      font-size: 2.5rem;
+      color: #7d1b17;
+      margin-bottom: 15px;
+    }
+    
+    .value-item h4 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    
+    .value-item p {
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.95rem;
+      color: #666;
+      line-height: 1.6;
+      margin: 0;
+    }
+    
+    .quote-section {
+      background: #f8f9fa;
+      padding: 60px 0;
+      text-align: center;
+    }
+    
+    .quote-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-style: italic;
+      color: #333;
+      max-width: 900px;
+      margin: 0 auto 20px;
+      line-height: 1.6;
+    }
+    
+    .quote-author {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      color: #7d1b17;
+      font-weight: 600;
+    }
+    
+    .cta-section {
+      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+      padding: 60px 0;
+      text-align: center;
+      color: white;
+    }
+    
+    .cta-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    
+    .cta-section p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+    
+    .cta-button {
+      background: white;
+      color: #7d1b17;
+      padding: 15px 40px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s ease;
+    }
+    
+    .cta-button:hover {
+      background: #f1c40f;
+      color: #222;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    
+    @media (max-width: 768px) {
+      .about-hero h1 {
+        font-size: 2.5rem;
+      }
+      
+      .about-hero p {
+        font-size: 1.1rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .stat-number {
+        font-size: 2.5rem;
+      }
+      
+      .quote-text {
+        font-size: 1.4rem;
+      }
+      
+      .mission-card {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <div class="top-banner">
+    <img src="assets/images/banner.jpg" alt="RGUKT Nuzvid Banner">
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarCollapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="index.html" class="nav-link">HOME</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link active">ABOUT</a></li>
+          <li class="nav-item"><a href="archive.html" class="nav-link">ARCHIVE</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+          <li class="nav-item"><a href="contribute.html" class="nav-link">CONTRIBUTE</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <div class="container text-center">
+      <h1>About Our Magazine</h1>
+      <p>A vibrant platform amplifying student voices, celebrating creativity, and fostering intellectual discourse at RGUKT Nuzvid</p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="content-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Our Story</h2>
+      </div>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <p style="font-family:'Roboto', sans-serif; font-size:1.15rem; line-height:1.9; color:#444; text-align:justify; margin-bottom:30px;">
+            Pragna was born from a shared vision—to create a space where creativity meets curiosity, and where every voice on campus finds a place to be heard. As the official magazine of RGUKT Nuzvid, Pragna embodies the spirit of collaboration, learning, and innovation that defines our university. It is more than just a publication; it is a living reflection of our community’s achievements, aspirations, and ideas. 
+          </p>
+          
+          <p style="font-family:'Roboto', sans-serif; font-size:1.15rem; line-height:1.9; color:#444; text-align:justify;">
+            Managed by the Communication and Events Club, Pragna serves as a platform for students and faculty to share their stories, celebrate milestones, and inspire one another. Through each issue, we strive to capture the vibrant rhythm of campus life and continue nurturing a culture of expression, excellence, and togetherness.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+  <section class="quote-section">
+    <div class="container">
+      <p class="quote-text">
+        "A campus magazine is not just paper and ink—it's the collective heartbeat of a university, 
+        where every story matters and every voice has the power to inspire."
+      </p>
+      <p class="quote-author">— Editorial Team, Communication and Events Club</p>
+    </div>
+  </section>
+
+  <!-- Management Section -->
+  <section class="content-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Managed By</h2>
+      </div>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="mission-card" style="border-left:4px solid #f1c40f;">
+            <h3 style="color:#222;">Communication & Events Club</h3>
+            <p>
+              Pragna is entirely envisioned, designed, and developed by the passionate members of the Communication & Events Club. Each issue is the result of their teamwork, creativity, and dedication—bringing together storytelling, design, and innovation to showcase the vibrant spirit of RGUKT Nuzvid.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-maroon">
+      <div class="footer-top">
+        <ul>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="archive.html">ARCHIVE</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="contribute.html">CONTRIBUTE</a></li>
+          <li><a href="index.html">HOME</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-separator"></div>
+
+      <div class="footer-bottom">
+        <ul>
+          <li><a href="fromtheeditor.html">FROM THE EDITOR</a></li>
+          <li><a href="specialthanks.html">SPECIAL THANKS</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="top-banner">
+      <img src="assets/images/monthly.jpg" alt="Monthly Edition Banner">
+    </div>
+
+    <div class="rgukt-copyrights">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <p>© 2025 RGUKT Nuzvid - All rights reserved</p>
+          </div>
+          <div class="col-12 col-md-4 text-center">
+            <ul>
+              <li><a href="privacypolicy.html">Privacy Policy |</a></li>
+              <li><a href="termsofuse.html">Terms of Use |</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-4 text-center text-md-end">
+            <p style="color: maroon; font-weight:600">COMMUNICATION & EVENTS CLUB</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

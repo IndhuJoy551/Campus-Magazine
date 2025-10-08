@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RGUKT Nuzvid Campus Magazine</title>
+  <meta name="description" content="RGUKT Nuzvid Campus Magazine - Latest student magazine.">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    .index-hero {
+      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+      color: white;
+      padding: 50px 0;
+      text-align: center;
+    }
+    
+    .index-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+      letter-spacing: -1px;
+    }
+    
+    .index-hero p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 300;
+      opacity: 0.95;
+      margin: 0;
+    }
+    
+    .flipbook-section {
+      padding: 60px 0;
+      background-color: #f5f5f5;
+    }
+    
+    .flipbook-section iframe {
+      border: none;
+      box-shadow: 0 4px 20px rgba(254, 254, 254, 0.1);
+    }
+    
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 2.2rem;
+      color: #7d1b17;
+      margin-bottom: 40px;
+      text-align: center;
+      position: relative;
+      display: inline-block;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: #f1c40f;
+    }
+    
+    @media (max-width: 768px) {
+      .index-hero h1 {
+        font-size: 2rem;
+      }
+      
+      .index-hero p {
+        font-size: 1rem;
+      }
+      
+      .section-title {
+        font-size: 1.8rem;
+      }
+      
+      .flipbook-section {
+        padding: 40px 0;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <div class="top-banner">
+    <img src="assets/images/banner.jpg" alt="RGUKT Nuzvid Banner">
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarCollapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="index.html" class="nav-link active">HOME</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">ABOUT</a></li>
+          <li class="nav-item"><a href="archive.html" class="nav-link">ARCHIVE</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+          <li class="nav-item"><a href="contribute.html" class="nav-link">CONTRIBUTE</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="index-hero">
+    <div class="container">
+      <h1>Latest Magazine Edition</h1>
+      <p>Discover stories, creativity and voices from RGUKT Nuzvid</p>
+    </div>
+  </section>
+
+  <!-- Flipbook Section -->
+  <main class="flipbook-section">
+    <div class="container">
+      <h2 class="section-title">Explore the first Rgukt Magazine!</h2>
+      <iframe 
+        src="https://online.fliphtml5.com/emazp/osuq" 
+        allowfullscreen="true" 
+        allowtransparency="true" 
+        frameborder="0" 
+        scrolling="no" 
+        seamless="seamless"
+        style="width:100%; height:80vh;">
+      </iframe>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-maroon">
+
+      <!-- Top Links -->
+      <div class="footer-top">
+        <ul>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="archive.html">ARCHIVE</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="contribute.html">CONTRIBUTE</a></li>
+          <li><a href="index.html">HOME</a></li>
+        </ul>
+      </div>
+
+      <!-- White Separator -->
+      <div class="footer-separator"></div>
+
+      <!-- Bottom Links -->
+      <div class="footer-bottom">
+        <ul>
+          <li><a href="fromtheeditor.html">FROM THE EDITOR</a></li>
+          <li><a href="specialthanks.html">SPECIAL THANKS</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Monthly Image Section -->
+    <div class="top-banner">
+      <img src="assets/images/monthly.jpg" alt="Monthly Edition Banner">
+    </div>
+
+    <!-- Copyright Footer -->
+    <div class="rgukt-copyrights">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <p>© 2025 RGUKT Nuzvid - All rights reserved</p>
+          </div>
+          <div class="col-12 col-md-4 text-center">
+            <ul>
+              <li><a href="privacypolicy.html">Privacy Policy |</a></li>
+              <li><a href="termsofuse.html">Terms of Use |</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-4 text-center text-md-end">
+            <p style="color: rgba(255, 0, 0, 0.799); font-weight:600">COMMUNICATION & EVENTS CLUB</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
