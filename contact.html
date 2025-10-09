@@ -83,6 +83,10 @@
       color: #7d1b17;
       text-decoration: none;
       transition: color 0.3s ease;
+      word-break: break-word;
+      overflow-wrap: break-word;
+      display: inline-block;
+      max-width: 100%;
     }
     
     .contact-card a:hover {
@@ -121,6 +125,38 @@
       
       .contact-card {
         padding: 40px 25px;
+      }
+      
+      .contact-card a {
+        font-size: 1.1rem;
+      }
+      
+      .contact-card h4 {
+        font-size: 1.5rem;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .contact-card {
+        padding: 30px 20px;
+      }
+      
+      .contact-card a {
+        font-size: 0.95rem;
+      }
+      
+      .contact-card h4 {
+        font-size: 1.3rem;
+      }
+      
+      .contact-card h3 {
+        font-size: 1.2rem;
+      }
+    }
+    
+    @media (max-width: 400px) {
+      .contact-card a {
+        font-size: 0.85rem;
       }
     }
   </style>
@@ -178,9 +214,9 @@
         <!-- Club Official Email -->
         <div class="col-md-6">
           <div class="contact-card dark-card">
-            <h3>Club's Official Email</h3>
+            <h3>Official Email</h3>
             <h4>Get in Touch!</h4>
-            <a href="mailto:official.club@university.edu">campusmagazine@rguktn.ac.in</a>
+            <a href="mailto:campusmagazine@rguktn.ac.in">campusmagazine@rguktn.ac.in</a>
           </div>
         </div>
 
@@ -229,7 +265,7 @@
             </ul>
           </div>
           <div class="col-12 col-md-4 text-center text-md-end">
-            <p style="color: rgba(255, 0, 0, 0.799); font-weight:600">COMMUNICATION & EVENTS CLUB</p>
+            <p style="color: rgba(255, 0, 0, 0.799); font-weight:600">CAMPUS MAGAZINE BODY-NUZVID</p>
           </div>
         </div>
       </div>

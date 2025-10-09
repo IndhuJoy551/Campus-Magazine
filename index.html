@@ -44,11 +44,6 @@
       background-color: #f5f5f5;
     }
     
-    .flipbook-section iframe {
-      border: none;
-      box-shadow: 0 4px 20px rgba(254, 254, 254, 0.1);
-    }
-    
     .section-title {
       font-family: 'Playfair Display', serif;
       font-weight: 600;
@@ -72,6 +67,39 @@
       height: 3px;
       background: #f1c40f;
     }
+
+    .pdf-viewer-container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .pdf-viewer-container iframe {
+      width: 100%;
+      height: 800px;
+      border: none;
+    }
+
+    .pdf-download-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .pdf-download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(125, 27, 23, 0.3);
+      color: white;
+    }
     
     @media (max-width: 768px) {
       .index-hero h1 {
@@ -88,6 +116,16 @@
       
       .flipbook-section {
         padding: 40px 0;
+      }
+
+      .pdf-viewer-container iframe {
+        height: 600px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .pdf-viewer-container iframe {
+        height: 500px;
       }
     }
   </style>
@@ -130,19 +168,23 @@
     </div>
   </section>
 
-  <!-- Flipbook Section -->
+  <!-- PDF Viewer Section -->
   <main class="flipbook-section">
     <div class="container">
-      <h2 class="section-title">Explore the first Rgukt Magazine!</h2>
-      <iframe 
-        src="https://online.fliphtml5.com/emazp/osuq" 
-        allowfullscreen="true" 
-        allowtransparency="true" 
-        frameborder="0" 
-        scrolling="no" 
-        seamless="seamless"
-        style="width:100%; height:80vh;">
-      </iframe>
+      <h2 class="section-title">Explore the First RGUKT Magazine!</h2>
+      <div class="pdf-viewer-container">
+        <div
+          style="position:relative;padding-top:max(60%,324px);width:100%;height:0;">
+          <iframe style="position:absolute;border:none;width:100%;height:100%;left:0;top:0;" 
+                  src="https://online.fliphtml5.com/pragna-magazine/gkme/"
+                  seamless="seamless" 
+                  scrolling="no" 
+                  frameborder="0" 
+                  allowtransparency="true" 
+                  allowfullscreen="true" >
+          </iframe>
+        </div>
+      </div>
     </div>
   </main>
 
@@ -194,7 +236,7 @@
             </ul>
           </div>
           <div class="col-12 col-md-4 text-center text-md-end">
-            <p style="color: rgba(255, 0, 0, 0.799); font-weight:600">COMMUNICATION & EVENTS CLUB</p>
+            <p style="color: rgba(255, 0, 0, 0.799); font-weight:600">CAMPUS MAGAZINE BODY-NUZVID</p>
           </div>
         </div>
       </div>
