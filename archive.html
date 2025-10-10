@@ -5,240 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Archive - RGUKT Nuzvid Campus Magazine</title>
   <meta name="description" content="Browse past issues of RGUKT Nuzvid Campus Magazine.">
-  <link rel="icon" type="rguktlogo.png" href="https://rguktn.ac.in/assets_new/images/logo.png">
+  <link rel="icon" type="image/png" href="https://rguktn.ac.in/assets_new/images/logo.png">
 
   <!-- Bootstrap CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Custom CSS -->
   <link href="assets/css/style.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
-  
-  <style>
-    .archive-hero {
-      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
-      color: white;
-      padding: 60px 0;
-      text-align: center;
-    }
-    
-    .archive-hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: 3rem;
-      margin-bottom: 15px;
-      letter-spacing: -1px;
-    }
-    
-    .archive-hero p {
-      font-family: 'Poppins', sans-serif;
-      font-size: 1.15rem;
-      font-weight: 300;
-      opacity: 0.95;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-    
-    .archive-content {
-      padding: 80px 0;
-      background-color: #f5f5f5;
-    }
-    
-    .archive-card {
-      background: white;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-      height: 100%;
-      border: none;
-      position: relative;
-    }
-    
-    .archive-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #7d1b17, #f1c40f);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.4s ease;
-    }
-    
-    .archive-card:hover::before {
-      transform: scaleX(1);
-    }
-    
-    .archive-card:hover {
-      transform: translateY(-12px);
-      box-shadow: 0 12px 35px rgba(125, 27, 23, 0.15);
-    }
-    
-    .archive-card .card-img-top {
-      height: auto;
-      width: 100%;
-      object-fit: cover;
-      border-bottom: none;
-      transition: all 0.4s ease;
-      position: relative;
-      display: block;
-    }
-    
-    .archive-card:hover .card-img-top {
-      transform: scale(1.02);
-    }
-    
-    .card-img-wrapper {
-      overflow: hidden;
-      position: relative;
-    }
-    
-    .card-img-wrapper::after {
-      content: '📖';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%) scale(0);
-      font-size: 4rem;
-      opacity: 0;
-      transition: all 0.3s ease;
-      background: rgba(125, 27, 23, 0.9);
-      width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    
-    .archive-card:hover .card-img-wrapper::after {
-      transform: translate(-50%, -50%) scale(1);
-      opacity: 1;
-    }
-    
-    .archive-card .card-body {
-      padding: 30px;
-      background: white;
-    }
-    
-    .archive-card .card-title {
-      font-family: 'Playfair Display', serif;
-      font-weight: 600;
-      font-size: 1.5rem;
-      color: #7d1b17;
-      margin-bottom: 15px;
-      transition: color 0.3s ease;
-    }
-    
-    .archive-card:hover .card-title {
-      color: #a82824;
-    }
-    
-    .archive-card .card-text {
-      font-family: 'Roboto', sans-serif;
-      font-size: 1rem;
-      color: #666;
-      line-height: 1.7;
-      margin-bottom: 20px;
-    }
-    
-    .archive-card .btn-primary {
-      background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
-      border: none;
-      padding: 12px 30px;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 500;
-      font-size: 1rem;
-      border-radius: 50px;
-      transition: all 0.3s ease;
-      position: relative;
-      overflow: hidden;
-      z-index: 1;
-    }
-    
-    .archive-card .btn-primary::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%);
-      transition: left 0.4s ease;
-      z-index: -1;
-    }
-    
-    .archive-card .btn-primary:hover::before {
-      left: 0;
-    }
-    
-    .archive-card .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(125, 27, 23, 0.3);
-      color: #222;
-    }
-    
-    .issue-badge {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      background: rgba(241, 196, 15, 0.95);
-      color: #222;
-      padding: 8px 20px;
-      border-radius: 50px;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 600;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-      z-index: 2;
-    }
-    
-    @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-    
-    .archive-card {
-      animation: fadeInUp 0.6s ease-out;
-    }
-    
-    @media (max-width: 768px) {
-      .archive-hero h1 {
-        font-size: 2.2rem;
-      }
-      
-      .archive-hero p {
-        font-size: 1rem;
-      }
-      
-      .archive-card .card-img-top {
-        padding: 0;
-      }
-      
-      .archive-card .card-body {
-        padding: 20px;
-      }
-      
-      .archive-card .card-title {
-        font-size: 1.3rem;
-      }
-      
-      .archive-content {
-        padding: 50px 0;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -269,26 +42,19 @@
   <section class="archive-hero">
     <div class="container">
       <h1>Magazine Archive</h1>
-      <p>Welcome to the archive of Pragna. Since this is our first edition, here's the inaugural magazine for you to explore.</p>
+      <p id="archiveDescription">Explore all editions of our campus magazine.</p>
     </div>
   </section>
 
   <!-- Main Archive Content -->
   <main class="archive-content">
     <div class="container">
-      <div class="row justify-content-center">
-        <!-- First Magazine Flipbook Box -->
-        <div class="col-md-6">
-          <div class="archive-card">
-            <div class="card-img-wrapper">
-              <img src="assets/images/coverpage.jpg" class="card-img-top" alt="First Magazine Cover">
-            </div>
-            <div class="card-body text-center">
-              <h5 class="card-title">Edition 1 - Oct 2025</h5>
-              <p class="card-text">This is the first edition of <strong>Pragna</strong>.</p>
-              <a href="https://heyzine.com/flip-book/ba173e59a1.html" target="_blank" class="btn btn-primary">Read Flipbook</a>
-            </div>
+      <div id="archiveContainer" class="row justify-content-center">
+        <div class="loading-spinner">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
           </div>
+          <p class="mt-3">Loading magazine archive...</p>
         </div>
       </div>
     </div>
@@ -298,7 +64,6 @@
   <footer>
     <div class="footer-maroon">
 
-      <!-- Top Links -->
       <div class="footer-top">
         <ul>
           <li><a href="about.html">ABOUT</a></li>
@@ -309,10 +74,8 @@
         </ul>
       </div>
 
-      <!-- White Separator -->
       <div class="footer-separator"></div>
 
-      <!-- Bottom Links -->
       <div class="footer-bottom">
         <ul>
           <li><a href="fromtheeditor.html">FROM THE EDITOR</a></li>
@@ -322,12 +85,10 @@
 
     </div>
 
-    <!-- Monthly Image Section -->
     <div class="top-banner">
       <img src="assets/images/monthly.jpg" alt="Monthly Edition Banner">
     </div>
 
-    <!-- Copyright Footer -->
     <div class="rgukt-copyrights">
       <div class="container">
         <div class="row justify-content-between align-items-center">
@@ -351,6 +112,103 @@
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Archive Loading Script -->
+  <script>
+    async function loadArchive() {
+      try {
+        // Try multiple possible paths for better compatibility
+        const paths = [
+          'assets/data/magazines.json',
+          './assets/data/magazines.json',
+          '/assets/data/magazines.json'
+        ];
+        
+        let response = null;
+        let lastError = null;
+        
+        for (let path of paths) {
+          try {
+            response = await fetch(path);
+            if (response.ok) {
+              console.log(`Successfully fetched from: ${path}`);
+              break;
+            } else {
+              lastError = `Path ${path} returned status ${response.status}`;
+            }
+          } catch (e) {
+            lastError = `Error fetching from ${path}: ${e.message}`;
+            console.warn(lastError);
+          }
+        }
+        
+        if (!response || !response.ok) {
+          throw new Error(`Failed to load magazine data. Last error: ${lastError}`);
+        }
+        
+        const data = await response.json();
+        console.log('Archive data loaded:', data);
+        
+        const magazines = data.magazines;
+        
+        if (!magazines || magazines.length === 0) {
+          document.getElementById('archiveContainer').innerHTML = `
+            <div class="no-magazines">
+              <h3>No Magazines Yet</h3>
+              <p>Check back soon for our first edition!</p>
+            </div>
+          `;
+          return;
+        }
+
+        // Update description if it's the first edition
+        if (magazines.length === 1) {
+          document.getElementById('archiveDescription').textContent = 
+            `Welcome to the archive of ${data.settings.magazineName}. Since this is our first edition, here's the inaugural magazine for you to explore.`;
+        }
+
+        // Sort magazines by ID in descending order (newest first)
+        const sortedMagazines = [...magazines].sort((a, b) => b.id - a.id);
+
+        // Generate magazine cards
+        const container = document.getElementById('archiveContainer');
+        container.innerHTML = sortedMagazines.map(magazine => `
+          <div class="col-md-6 col-lg-4">
+            <div class="archive-card">
+              ${magazine.badge ? `<div class="issue-badge">${magazine.badge}</div>` : ''}
+              <div class="card-img-wrapper">
+                <img src="${magazine.coverImage}" class="card-img-top" alt="${magazine.title} Cover" onerror="this.src='assets/images/placeholder.jpg'">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">${magazine.title}</h5>
+                <p class="card-text">${magazine.description}</p>
+                <a href="${magazine.flipbookUrl}" target="_blank" class="btn btn-primary" aria-label="Read ${magazine.title}">Read Flipbook</a>
+              </div>
+            </div>
+          </div>
+        `).join('');
+
+        // Add staggered animation
+        document.querySelectorAll('.archive-card').forEach((card, index) => {
+          card.style.animationDelay = `${index * 0.1}s`;
+        });
+
+      } catch (error) {
+        console.error('Error loading archive:', error);
+        document.getElementById('archiveContainer').innerHTML = `
+          <div class="error-message">
+            <h4>Unable to load archive</h4>
+            <p>Error: ${error.message}</p>
+            <p>Please check the browser console (F12 → Console) for more details.</p>
+          </div>
+        `;
+      }
+    }
+
+    // Load archive when page loads
+    document.addEventListener('DOMContentLoaded', loadArchive);
+  </script>
+
   <script src="assets/js/script.js"></script>
 </body>
 </html>

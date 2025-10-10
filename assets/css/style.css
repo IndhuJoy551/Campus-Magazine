@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap');
 
 * {
   margin: 0;
@@ -95,7 +95,6 @@ body {
   width: 100%;
 }
 
-/* Mobile toggler - FIXED */
 .navbar-dark .navbar-toggler {
   border: 1px solid rgba(255, 255, 255, 0.3);
   padding: 0.5rem 0.75rem;
@@ -313,13 +312,13 @@ footer .top-banner img {
 }
 
 .archive-card .card-img-top {
-      height: 500px;
-      object-fit: contain;
-      border-bottom: 1px solid #e0e0e0;
-      transition: all 0.4s ease;
-      position: relative;
-      background-color: #f9f9f9;
-    }
+  height: 500px;
+  object-fit: contain;
+  border-bottom: 1px solid #e0e0e0;
+  transition: all 0.4s ease;
+  position: relative;
+  background-color: #f9f9f9;
+}
 
 .card-body {
   padding: 20px;
@@ -352,7 +351,320 @@ footer .top-banner img {
   box-shadow: 0 4px 12px rgba(125, 27, 23, 0.3);
 }
 
-/* RESPONSIVE STYLES */
+.index-hero {
+  background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+  color: white;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.index-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.index-hero p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 300;
+  opacity: 0.95;
+  margin: 0;
+}
+
+.flipbook-section {
+  padding: 60px 0;
+  background-color: #f5f5f5;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 2.2rem;
+  color: #7d1b17;
+  margin-bottom: 40px;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: #f1c40f;
+}
+
+.pdf-viewer-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  padding: 0;
+}
+
+.pdf-viewer-container iframe {
+  width: 100%;
+  height: 800px;
+  border: none;
+}
+
+.archive-hero {
+  background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.archive-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 3rem;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.archive-hero p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 300;
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.archive-content {
+  padding: 80px 0;
+  background-color: #f5f5f5;
+}
+
+.archive-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  height: 100%;
+  border: none;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.archive-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #7d1b17, #f1c40f);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+  z-index: 1;
+}
+
+.archive-card:hover::before {
+  transform: scaleX(1);
+}
+
+.archive-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 12px 35px rgba(125, 27, 23, 0.15);
+}
+
+.archive-card .card-img-top {
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: none;
+  transition: all 0.4s ease;
+  position: relative;
+  display: block;
+}
+
+.archive-card:hover .card-img-top {
+  transform: scale(1.02);
+}
+
+.card-img-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.card-img-wrapper::after {
+  content: 'VIEW';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  opacity: 0;
+  transition: all 0.3s ease;
+  background: rgba(125, 27, 23, 0.9);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 3px;
+}
+
+.archive-card:hover .card-img-wrapper::after {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+.archive-card .card-body {
+  padding: 30px;
+  background: white;
+}
+
+.archive-card .card-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #7d1b17;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.archive-card:hover .card-title {
+  color: #a82824;
+}
+
+.archive-card .card-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.archive-card .btn-primary {
+  background: linear-gradient(135deg, #7d1b17 0%, #a82824 100%);
+  border: none;
+  padding: 12px 30px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.archive-card .btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%);
+  transition: left 0.4s ease;
+  z-index: -1;
+}
+
+.archive-card .btn-primary:hover::before {
+  left: 0;
+}
+
+.archive-card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(125, 27, 23, 0.3);
+  color: #222;
+}
+
+.issue-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(241, 196, 15, 0.95);
+  color: #222;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 2;
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: 60px 0;
+  font-family: 'Poppins', sans-serif;
+  color: #7d1b17;
+}
+
+.loading-spinner p {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.error-message {
+  text-align: center;
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+  color: #d9534f;
+  background: #f8d7da;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.error-message h4 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.no-magazines {
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+}
+
+.no-magazines h3 {
+  color: #7d1b17;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.archive-card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* ========================================
+   RESPONSIVE STYLES
+   ======================================== */
+
 @media (max-width: 992px) {
   .custom-navbar {
     padding: 0.6rem 0;
@@ -448,6 +760,50 @@ footer .top-banner img {
     word-break: break-word;
     overflow-wrap: break-word;
   }
+
+  .index-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .index-hero p {
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .flipbook-section {
+    padding: 40px 0;
+  }
+
+  .pdf-viewer-container iframe {
+    height: 600px;
+  }
+
+  .archive-hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .archive-hero p {
+    font-size: 1rem;
+  }
+  
+  .archive-card .card-img-top {
+    padding: 0;
+  }
+  
+  .archive-card .card-body {
+    padding: 20px;
+  }
+  
+  .archive-card .card-title {
+    font-size: 1.3rem;
+  }
+  
+  .archive-content {
+    padding: 50px 0;
+  }
 }
 
 @media (max-width: 576px) {
@@ -500,6 +856,10 @@ footer .top-banner img {
   .contact-card {
     padding: 30px 20px !important;
   }
+
+  .pdf-viewer-container iframe {
+    height: 500px;
+  }
 }
 
 @media (max-width: 400px) {
@@ -511,6 +871,7 @@ footer .top-banner img {
     font-size: 0.85rem;
   }
 }
+
 
 .no-margin {
   margin: 0 !important;
