@@ -12,6 +12,13 @@
   <!-- Custom CSS -->
   <link href="assets/css/style.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Fix for flickering animation -->
+  <style>
+    .archive-card {
+      animation: none !important;
+    }
+  </style>
 </head>
 <body>
 
@@ -187,11 +194,6 @@
             </div>
           </div>
         `).join('');
-
-        // Add staggered animation
-        document.querySelectorAll('.archive-card').forEach((card, index) => {
-          card.style.animationDelay = `${index * 0.1}s`;
-        });
 
       } catch (error) {
         console.error('Error loading archive:', error);
