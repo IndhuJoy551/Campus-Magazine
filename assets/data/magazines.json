@@ -4,16 +4,29 @@
       "id": 1,
       "title": "Pragna - Edition 1 (Oct 2025)",
       "description": "This is the first edition of <strong>Pragna</strong>, the official RGUKT Nuzvid campus magazine. Discover stories, creativity and voices from our campus community.",
-      "coverImage": "assets/images/coverpage.jpg",
+      "coverImage": "assets/images/coverpage1.jpg",
       "flipbookUrl": "https://heyzine.com/flip-book/ba173e59a1.html",
       "pdfUrl": "assets/pdfs/edition1.pdf",
       "publishDate": "2025-10-01",
       "badge": "First Edition",
       "featured": true
     }
+
+    {
+      "id": 2,
+      "title": "Pragna - Edition 2 (Nov 2025)",
+      "description": "The Second Issue of <strong>Pragna</strong>",
+      "coverImage": "assets/images/coverpage2.jpg",
+      "flipbookUrl": "https://heyzine.com/flip-book/ba173e59a1.html",
+      "pdfUrl": "assets/pdfs/edition2.pdf",
+      "publishDate": "2025-11-08",
+      "badge": "Second Edition",
+      "featured": true
+    }
   ],
+
   "settings": {
-    "latestMagazineId": 1,
+    "latestMagazineId": 2,
     "websiteName": "RGUKT Nuzvid Campus Magazine",
     "magazineName": "Pragna"
   }
