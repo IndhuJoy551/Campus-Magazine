@@ -23,6 +23,16 @@
       "flipbookUrl": "https://heyzine.com/flip-book/e2ba3102af.html",
       "pdfUrl": "assets/pdfs/edition2.pdf",
       "publishDate": "2025-11-08",
+      "badge": "Second Edition"
+    },
+    {
+      "id": 3,
+      "title": "Pragna - Edition 3 (Dec 2025)",
+      "description": "The third issue of <strong>Pragna</strong> featuring more incredible student stories and creativity.",
+      "coverImage": "assets/images/coverpage3.png",
+      "flipbookUrl": "https://online.fliphtml5.com/pragna-magazine/noyv/",
+      "pdfUrl": "assets/pdfs/edition3.pdf",
+      "publishDate": "2025-12-10",
       "badge": "Latest"
     }
   ]
