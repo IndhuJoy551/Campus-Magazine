@@ -28,11 +28,7 @@
     {
       "id": 3,
       "title": "Pragna - Edition 3 (Dec 2025)",
-<<<<<<< HEAD
-      "description": "The third issue of <strong>Pragna</strong> featuring more incredible student stories and creativity.",
-=======
       "description": "The December issue of <strong>Pragna</strong> featuring more incredible student stories and creativity.",
->>>>>>> b4bb149d56b26912b15b9439b685317ae14d09b2
       "coverImage": "assets/images/coverpage3.png",
       "flipbookUrl": "https://online.fliphtml5.com/pragna-magazine/noyv/",
       "pdfUrl": "assets/pdfs/edition3.pdf",
