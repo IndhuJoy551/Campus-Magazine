@@ -1,6 +1,6 @@
 {
   "settings": {
-    "latestMagazineId": 4,
+    "latestMagazineId": 5,
     "websiteName": "RGUKT Nuzvid Campus Magazine",
     "magazineName": "Pragna"
   },
@@ -31,7 +31,7 @@
       "description": "The December issue of <strong>Pragna</strong> featuring new issues in the campus and Announcement of Techzite'25.",
       "coverImage": "assets/images/coverpage3.jpg",
       "flipbookUrl": "https://heyzine.com/flip-book/6e5c224002.html",
-      "pdfUrl": "assets/pdfs/edition4.pdf",
+      "pdfUrl": "assets/pdfs/edition3.pdf",
       "publishDate": "2025-12-10",
       "badge": "Third Edition"
     },
@@ -43,7 +43,16 @@
       "flipbookUrl": "https://heyzine.com/flip-book/031e11fab9.html",
       "pdfUrl": "assets/pdfs/edition4.pdf",
       "publishDate": "2026-01-16",
+      "badge": "Edition Four"
+    },
+    {
+      "id": 5,
+      "title": "Pragna - Edition 5 (Feb 2026)",
+      "description": "The February issue of <strong>Pragna</strong>.",
+      "coverImage": "assets/images/coverpage5.jpg",
+      "flipbookUrl": "https://heyzine.com/flip-book/bf2afd6f05.html",
+      "pdfUrl": "assets/pdfs/edition5.pdf",
+      "publishDate": "2026-02-13",
       "badge": "Latest"
     }
   ]
-}
