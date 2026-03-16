@@ -1,6 +1,6 @@
 {
   "settings": {
-    "latestMagazineId": 5,
+    "latestMagazineId": 6,
     "websiteName": "RGUKT Nuzvid Campus Magazine",
     "magazineName": "Pragna"
   },
@@ -53,6 +53,16 @@
       "flipbookUrl": "https://heyzine.com/flip-book/0476f84ed9.html",
       "pdfUrl": "assets/pdfs/edition5.pdf",
       "publishDate": "2026-02-13",
+      "badge": "Edition Five"
+    },
+    {
+      "id": 6,
+      "title": "Pragna - Edition 6 (March 2026)",
+      "description": "The March issue of <strong>Pragna</strong>.",
+      "coverImage": "assets/images/coverpage6.jpeg",
+      "flipbookUrl": "https://heyzine.com/flip-book/81de88abb4.html",
+      "pdfUrl": "assets/pdfs/edition6.pdf",
+      "publishDate": "2026-03-16",
       "badge": "Latest"
     }
   ]
