@@ -73,6 +73,16 @@
       "flipbookUrl": "https://heyzine.com/flip-book/12005c05b1.html",
       "pdfUrl": "assets/pdfs/edition7.pdf",
       "publishDate": "2026-04-26",
+      "badge": "Edition 7"
+    }
+    {
+      "id": 8,
+      "title": "Pragna - Edition 8 (May 2026)",
+      "description": "The May issue of <strong>Pragna</strong>.",
+      "coverImage": "assets/images/coverpage7.jpeg",
+      "flipbookUrl": "https://heyzine.com/flip-book/bd6ae45b11.html",
+      "pdfUrl": "assets/pdfs/edition7.pdf",
+      "publishDate": "2026-05-31",
       "badge": "Latest"
     }
   ]
