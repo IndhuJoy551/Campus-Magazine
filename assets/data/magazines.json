@@ -1,6 +1,6 @@
 {
   "settings": {
-    "latestMagazineId": 9,
+    "latestMagazineId": 10,
     "websiteName": "RGUKT Nuzvid Campus Magazine",
     "magazineName": "Pragna"
   },
@@ -11,7 +11,7 @@
       "description": "This is the first edition of <strong>Pragna</strong>, the official RGUKT Nuzvid campus magazine. Discover stories, creativity and voices from our campus community.",
       "coverImage": "assets/images/coverpage1.jpg",
       "flipbookUrl": "https://heyzine.com/flip-book/ba173e59a1.html",
-      "pdfUrl": "assets/pdfs/edition1.pdf",
+      "pdfUrl": "pdf/edition1.pdf",
       "publishDate": "2025-10-01",
       "badge": "First Edition"
     },
@@ -21,7 +21,7 @@
       "description": "The second issue of <strong>Pragna</strong> featuring more incredible student stories and creativity.",
       "coverImage": "assets/images/coverpage2.png",
       "flipbookUrl": "https://heyzine.com/flip-book/e2ba3102af.html",
-      "pdfUrl": "assets/pdfs/edition2.pdf",
+      "pdfUrl": "pdf/edition2.pdf",
       "publishDate": "2025-11-08",
       "badge": "Second Edition"
     },
@@ -31,7 +31,7 @@
       "description": "The December issue of <strong>Pragna</strong> featuring new issues in the campus and Announcement of Techzite'25.",
       "coverImage": "assets/images/coverpage3.jpg",
       "flipbookUrl": "https://heyzine.com/flip-book/6e5c224002.html",
-      "pdfUrl": "assets/pdfs/edition3.pdf",
+      "pdfUrl": "pdf/edition3.pdf",
       "publishDate": "2025-12-10",
       "badge": "Third Edition"
     },
@@ -41,7 +41,7 @@
       "description": "The January issue of <strong>Pragna</strong> featuring new issues in the campus and Announcement of Techzite'25.",
       "coverImage": "assets/images/coverpage4.jpeg",
       "flipbookUrl": "https://heyzine.com/flip-book/031e11fab9.html",
-      "pdfUrl": "assets/pdfs/edition4.pdf",
+      "pdfUrl": "pdf/edition4.pdf",
       "publishDate": "2026-01-16",
       "badge": "Edition Four"
     },
@@ -51,7 +51,7 @@
       "description": "The February issue of <strong>Pragna</strong>.",
       "coverImage": "assets/images/coverpage5.jpeg",
       "flipbookUrl": "https://heyzine.com/flip-book/0476f84ed9.html",
-      "pdfUrl": "assets/pdfs/edition5.pdf",
+      "pdfUrl": "pdf/edition5.pdf",
       "publishDate": "2026-02-13",
       "badge": "Edition Five"
     },
@@ -61,7 +61,7 @@
       "description": "The March issue of <strong>Pragna</strong>.",
       "coverImage": "assets/images/coverpage6.jpeg",
       "flipbookUrl": "https://heyzine.com/flip-book/7b9de9724c.html",
-      "pdfUrl": "assets/pdfs/edition6.pdf",
+      "pdfUrl": "pdf/edition6.pdf",
       "publishDate": "2026-03-16",
       "badge": "Edition Six"
     },
@@ -71,7 +71,7 @@
       "description": "The April issue of <strong>Pragna</strong>.",
       "coverImage": "assets/images/coverpage7.jpeg",
       "flipbookUrl": "https://heyzine.com/flip-book/12005c05b1.html",
-      "pdfUrl": "assets/pdfs/edition7.pdf",
+      "pdfUrl": "pdf/edition7.pdf",
       "publishDate": "2026-04-26",
       "badge": "Edition 7"
     },
@@ -81,7 +81,7 @@
       "description": "The May issue of <strong>Pragna</strong>.",
       "coverImage": "assets/images/coverpage8.jpg",
       "flipbookUrl": "https://heyzine.com/flip-book/bd6ae45b11.html",
-      "pdfUrl": "assets/pdfs/edition8.pdf",
+      "pdfUrl": "pdf/edition8.pdf",
       "publishDate": "2026-05-31",
       "badge": "Edition Eight"
     },
@@ -91,8 +91,18 @@
       "description": "The June-July issue of <strong>Pragna</strong>.",
       "coverImage": "assets/images/coverpage9.jpeg",
       "flipbookUrl": "https://heyzine.com/flip-book/dff248426d.html",
-      "pdfUrl": "assets/pdfs/edition9.pdf",
+      "pdfUrl": "pdf/edition9.pdf",
       "publishDate": "2026-08-07",
+      "badge": "Edition Nine"
+    },
+    {
+      "id": 10,
+      "title": "Pragna - Edition 10 (August 2026)",
+      "description": "The August issue of <strong>Pragna</strong>.",
+      "coverImage": "assets/images/coverpage10.jpeg",
+      "flipbookUrl": "https://heyzine.com/flip-book/5b57884104.html",
+      "pdfUrl": "pdf/edition10.pdf",
+      "publishDate": "2026-12-04",
       "badge": "Latest"
     }
   ]
