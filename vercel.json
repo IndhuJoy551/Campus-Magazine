@@ -1,7 +1,6 @@
 {
   "buildCommand": "echo 'Static site'",
   "outputDirectory": "./",
-  "public": true,
   "headers": [
     {
       "source": "/assets/:path*",
